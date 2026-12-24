@@ -95,7 +95,7 @@
   .kitlist .l{flex:1;font-weight:600} .kitlist .md{font-size:.8rem;color:var(--mut)}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.8rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -128,7 +128,7 @@
       <p class="lead">Attacks and system outages come without warning. The impact depends on what was agreed in advance: who makes decisions, where the backup is, and how to serve people on paper.</p>
       <div class="cta">
         <a class="btn" href="#caso">Understand the case</a>
-        <a class="btn ghost" href="#kit">Download the kit</a>
+        <a class="btn ghost" href="#pecas-kit">Download the kit</a>
       </div>
     </div>
     <aside><h2>The 3 questions the kit answers</h2><ul><li><strong>Plan:</strong> What must keep running, and who decides?</li><li><strong>Protect:</strong> Can the backup really be restored? Who has access to what?</li><li><strong>Continue:</strong> How do we serve people on paper, and what do we tell them?</li></ul></aside>
@@ -136,7 +136,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In brief</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>When a system goes down or an attack hits, the impact depends on what was in place beforehand. The Continuity Kit is a free set of printable sheets and a simple checker, designed for small businesses, city governments, and self-employed professionals. It helps define what must keep running, who decides, how to protect data, and what to do in the first 24 hours. All you need to get started is paper, a pen, and half an hour with your team. This is educational material and does not replace technical or legal advice.</p>
 </div></section>
 
@@ -163,7 +163,7 @@
     <div class="card"><span class="when">2</span><h3>2. Protect</h3><p>Reduce the likelihood and impact of damage.</p><ul><li>3-2-1 backup with a restore test</li><li>Strong passwords and a second factor</li><li>Up-to-date software</li><li>Minimum access: who can access what</li><li>Critical vendors</li></ul></div>
     <div class="card"><span class="when">3</span><h3>3. Continue</h3><p>Keep serving people and communicating with them during a crisis.</p><ul><li>Manual mode: paper sheets</li><li>Notice to customers and citizens</li><li>Incident log</li><li>30-minute drill every quarter</li></ul></div>
   </div>
-  <p style="margin-top:26px"><a class="btn" href="#kit">Open the sheets</a></p>
+  <p style="margin-top:26px"><a class="btn" href="#pecas-kit">Open the sheets</a></p>
 </div></section>
 
 <section id="horas"><div class="wrap">
@@ -195,7 +195,7 @@
 
 <div class="techzone">
 
-<section id="kit"><div class="wrap">
+<section id="pecas-kit"><div class="wrap">
   <span class="chip">The kit</span>
   <h2>10 sheets to print</h2>
   <p class="sub">Each sheet is available as a web page (for printing) and in Markdown (for editing). Print them and store them somewhere that does not depend on a computer.</p>
@@ -219,6 +219,47 @@
   <h2>From paper to a score, and from the score to a drill</h2>
   <p class="sub">The checker is optional: it assesses what you filled in and shows what is missing.</p>
   <div class="flow"><span>Print the sheets</span><span class="arr">→</span><span>Fill them out with your team in 30 minutes</span><span class="arr">→</span><span>Copy the data into plano.json</span><span class="arr">→</span><span>Run the checker (score from 0 to 10)</span><span class="arr">→</span><span>Fix what is missing</span><span class="arr">→</span><span>Run a drill every quarter</span></div>
+</div></section>
+
+<!-- SEM-IA: São folhas para imprimir e um verificador que roda no seu computador, sem IA, sem API e sem internet. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what you need to have</h2>
+<p class="sub">Nothing: the guide, the sheets, and the checker are free, with no subscription and no usage fees. Your only cost is paper and printing. If you don't yet have an external drive or cloud storage for the backups the kit recommends, that's separate: check the price on the official website.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 What you use</h3><p>The checker is optional and runs on Python 3, which is free. It reads your plan, gives it a score from 0 to 10, and shows what's missing. The sheets only require paper and a pen.</p></div>
+</div>
+<p class="cu-n">The kit doesn't include prices for external drives or cloud storage; that cost depends on what you already have.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you agree, before a crisis hits, on what must keep running, who decides, how to protect data, and what to do in the first 24 hours. You get everything in the list below. It's free: the sheets only require paper and a pen; the checker is optional and needs Python 3 on your computer.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>What must keep running</strong><span>lists up to 5 essential services, with an owner, how long each can stay down, and what to do on paper.</span></div></li>
+<li><div><strong>Who decides</strong><span>defines who decides, who communicates, who handles the technical side, and who fills in for each person.</span></div></li>
+<li><div><strong>Contacts and vendors</strong><span>gathers, on two sheets, phone numbers kept outside the system and critical vendors, with a plan B for each one.</span></div></li>
+<li><div><strong>First 24 hours plan</strong><span>shows what to do in three steps: stop the damage, switch to manual mode, and restore calmly.</span></div></li>
+<li><div><strong>Protection checklist</strong><span>checks four areas: backups, passwords, updates, and who has access to each system.</span></div></li>
+<li><div><strong>Manual mode forms</strong><span>keeps work going on paper, with forms for customer service, receipts, orders, and daily tracking.</span></div></li>
+<li><div><strong>Ready-made notices</strong><span>provides four message templates for customers and residents, from the first notice to the return to normal.</span></div></li>
+<li><div><strong>Plan checker</strong><span>reads the plan you filled out on your computer, gives a score from 0 to 10 across 15 points, and flags what is missing.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What else is included</h3>
+<ul class="lista sim">
+<li><div><strong>Incident log</strong><span>records times, decisions, personal data involved, who was notified, and what to improve afterward.</span></div></li>
+<li><div><strong>30-minute drill</strong><span>trains the team with five crisis scenarios and a minute-by-minute script, without shutting anything down.</span></div></li>
+<li><div><strong>Plan template and example</strong><span>offers a blank plan to fill out and a fictional clinic example to test the checker.</span></div></li>
+<li><div><strong>Sheets in English and Spanish</strong><span>repeats the 10 sheets in English and Spanish, ready to print.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

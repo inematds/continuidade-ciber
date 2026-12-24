@@ -95,7 +95,7 @@
   .kitlist .l{flex:1;font-weight:600} .kitlist .md{font-size:.8rem;color:var(--mut)}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.8rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -128,7 +128,7 @@
       <p class="lead">Los ataques y las caídas del sistema no avisan. El daño depende de lo que se haya acordado antes: quién decide, dónde está la copia de seguridad y cómo atender en papel.</p>
       <div class="cta">
         <a class="btn" href="#caso">Entender el caso</a>
-        <a class="btn ghost" href="#kit">Descargar el kit</a>
+        <a class="btn ghost" href="#pecas-kit">Descargar el kit</a>
       </div>
     </div>
     <aside><h2>Las 3 preguntas que responde el kit</h2><ul><li><strong>Planificar:</strong> ¿qué no puede detenerse y quién decide?</li><li><strong>Proteger:</strong> ¿la copia de seguridad realmente permite restaurar? ¿Quién accede a cada cosa?</li><li><strong>Continuar:</strong> ¿cómo atendemos en papel y qué les decimos a las personas?</li></ul></aside>
@@ -136,7 +136,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Cuando el sistema deja de funcionar o se produce un ataque, el daño depende de lo que estaba preparado de antemano. El Kit de Continuidad es un conjunto gratuito de fichas para imprimir y un verificador sencillo, pensado para pequeñas empresas, municipios y profesionales independientes. Ayuda a definir qué no puede detenerse, quién decide, cómo proteger los datos y qué hacer durante las primeras 24 horas. Para empezar, basta con papel, bolígrafo y media hora con el equipo. Es material educativo y no sustituye la asesoría técnica o jurídica.</p>
 </div></section>
 
@@ -163,7 +163,7 @@
     <div class="card"><span class="when">2</span><h3>2. Proteger</h3><p>Reducir la probabilidad y el impacto del daño.</p><ul><li>Copia de seguridad 3-2-1 con prueba de restauración</li><li>Contraseña segura y segundo factor</li><li>Actualizaciones al día</li><li>Acceso mínimo: quién accede a cada cosa</li><li>Proveedores críticos</li></ul></div>
     <div class="card"><span class="when">3</span><h3>3. Continuar</h3><p>Seguir atendiendo y comunicándose con las personas durante la crisis.</p><ul><li>Modo manual: fichas en papel</li><li>Aviso a clientes y ciudadanos</li><li>Registro del incidente</li><li>Simulacro trimestral de 30 minutos</li></ul></div>
   </div>
-  <p style="margin-top:26px"><a class="btn" href="#kit">Abrir las fichas</a></p>
+  <p style="margin-top:26px"><a class="btn" href="#pecas-kit">Abrir las fichas</a></p>
 </div></section>
 
 <section id="horas"><div class="wrap">
@@ -195,7 +195,7 @@
 
 <div class="techzone">
 
-<section id="kit"><div class="wrap">
+<section id="pecas-kit"><div class="wrap">
   <span class="chip">El kit</span>
   <h2>10 fichas para imprimir</h2>
   <p class="sub">Cada ficha está disponible como página web (para imprimir) y en Markdown (para editar). Imprime las fichas y guárdalas en un lugar que no dependa de la computadora.</p>
@@ -219,6 +219,47 @@
   <h2>Del papel a la calificación, y de la calificación al simulacro</h2>
   <p class="sub">El verificador es opcional: sirve para medir lo que completaste y mostrar lo que falta.</p>
   <div class="flow"><span>Imprimir las fichas</span><span class="arr">→</span><span>Completarlas en 30 minutos con el equipo</span><span class="arr">→</span><span>Copiar los datos al plan.json</span><span class="arr">→</span><span>Ejecutar el verificador (calificación de 0 a 10)</span><span class="arr">→</span><span>Corregir lo que falta</span><span class="arr">→</span><span>Hacer un simulacro cada trimestre</span></div>
+</div></section>
+
+<!-- SEM-IA: São folhas para imprimir e um verificador que roda no seu computador, sem IA, sem API e sem internet. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué necesitas tener</h2>
+<p class="sub">Nada: la guía, las fichas y el verificador son gratuitos, sin suscripción ni cobro por uso. Solo gastas papel e impresión. Si todavía no tienes disco externo o nube para las copias de seguridad que recomienda el kit, eso va aparte: consulta el precio en el sitio oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 Lo que usas</h3><p>El verificador es opcional y funciona con Python 3, que es gratis. Lee tu plan, le pone una nota de 0 a 10 y muestra lo que falta. Las fichas solo piden papel y bolígrafo.</p></div>
+</div>
+<p class="cu-n">El kit no incluye precios de disco externo ni de nube; ese gasto depende de lo que ya tienes.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a dejar acordado, antes de la crisis, qué no puede detenerse, quién decide, cómo proteger los datos y qué hacer durante las primeras 24 horas. Para eso, recibes todo lo que está en la lista de abajo. Es gratuito: las fichas solo requieren papel y bolígrafo; el verificador es opcional y necesita Python 3 en la computadora.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Qué no puede detenerse</strong><span>enumera hasta 5 servicios esenciales, con responsable, tiempo que soportan detenidos y qué hacer en papel.</span></div></li>
+<li><div><strong>Quién decide</strong><span>define quién decide, quién comunica, quién se encarga de la parte técnica y quién reemplaza a cada persona.</span></div></li>
+<li><div><strong>Contactos y proveedores</strong><span>reúne, en dos fichas, teléfonos fuera del sistema y proveedores críticos, con un plan B para cada uno.</span></div></li>
+<li><div><strong>Plan de las primeras 24 horas</strong><span>muestra qué hacer en tres etapas: detener el daño, activar el modo manual y restaurar con calma.</span></div></li>
+<li><div><strong>Lista de protección</strong><span>revisa cuatro frentes: copias de seguridad, contraseñas, actualizaciones y quién tiene acceso a cada sistema.</span></div></li>
+<li><div><strong>Fichas del modo manual</strong><span>mantiene el trabajo en papel, con fichas de atención, recibo, pedido y seguimiento del día.</span></div></li>
+<li><div><strong>Avisos listos</strong><span>trae cuatro modelos de mensaje para clientes y ciudadanos, desde el primer aviso hasta la vuelta a la normalidad.</span></div></li>
+<li><div><strong>Verificador del plan</strong><span>lee el plan que completaste en la computadora, lo califica de 0 a 10 en 15 puntos y señala lo que falta.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué más incluye</h3>
+<ul class="lista sim">
+<li><div><strong>Registro del incidente</strong><span>guarda horarios, decisiones, datos personales involucrados, a quién se avisó y qué mejorar después.</span></div></li>
+<li><div><strong>Simulacro de 30 minutos</strong><span>entrena al equipo con cinco escenarios de crisis y un guion minuto a minuto, sin apagar nada.</span></div></li>
+<li><div><strong>Modelo y ejemplo de plan</strong><span>ofrece un plan en blanco para completar y un ejemplo ficticio de una clínica para probar el verificador.</span></div></li>
+<li><div><strong>Fichas en inglés y español</strong><span>repite las 10 fichas en inglés y en español, listas para imprimir.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

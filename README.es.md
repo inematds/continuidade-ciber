@@ -19,6 +19,34 @@ cp verificador/plano-modelo.json meu-plano.json     # complete con los datos de 
 python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # vea la nota y lo que falta (ejemplo ficticio)
 ```
 
+## Cuánto cuesta
+
+Nada: la guía, las fichas y el verificador son gratuitos, sin suscripción ni cobro por uso. Solo gastas papel e impresión. Si todavía no tienes disco externo o nube para las copias de seguridad que recomienda el kit, eso va aparte: consulta el precio en el sitio oficial.
+
+- **📦 Lo que usas:** El verificador es opcional y funciona con Python 3, que es gratis. Lee tu plan, le pone una nota de 0 a 10 y muestra lo que falta. Las fichas solo piden papel y bolígrafo.
+
+## Qué incluye el kit
+
+Este kit te ayuda a dejar acordado, antes de la crisis, qué no puede detenerse, quién decide, cómo proteger los datos y qué hacer durante las primeras 24 horas. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Qué no puede detenerse](kit/es/01-o-que-nao-pode-parar.html)**: enumera hasta 5 servicios esenciales, con responsable, tiempo que soportan detenidos y qué hacer en papel.
+- **[Quién decide](kit/es/02-quem-decide-papeis.html)**: define quién decide, quién comunica, quién se encarga de la parte técnica y quién reemplaza a cada persona.
+- **[Contactos y proveedores](kit/es/03-contatos-fora-do-sistema.html)**: reúne, en dos fichas, teléfonos fuera del sistema y proveedores críticos, con un plan B para cada uno.
+- **[Plan de las primeras 24 horas](kit/es/04-plano-primeiras-24h.html)**: muestra qué hacer en tres etapas: detener el daño, activar el modo manual y restaurar con calma.
+- **[Lista de protección](kit/es/05-protecao-checklist.html)**: revisa cuatro frentes: copias de seguridad, contraseñas, actualizaciones y quién tiene acceso a cada sistema.
+- **[Fichas del modo manual](kit/es/07-fichas-modo-manual.html)**: mantiene el trabajo en papel, con fichas de atención, recibo, pedido y seguimiento del día.
+- **[Avisos listos](kit/es/08-aviso-clientes-cidadaos.html)**: trae cuatro modelos de mensaje para clientes y ciudadanos, desde el primer aviso hasta la vuelta a la normalidad.
+- **[Verificador del plan](verificador/verifica.py)**: lee el plan que completaste en la computadora, lo califica de 0 a 10 en 15 puntos y señala lo que falta.
+
+**Qué más incluye**
+
+- **[Registro del incidente](kit/es/09-registro-do-incidente.html)**: guarda horarios, decisiones, datos personales involucrados, a quién se avisó y qué mejorar después.
+- **[Simulacro de 30 minutos](kit/es/10-simulado-30-min.html)**: entrena al equipo con cinco escenarios de crisis y un guion minuto a minuto, sin apagar nada.
+- **[Modelo y ejemplo de plan](verificador/plano-modelo.json)**: ofrece un plan en blanco para completar y un ejemplo ficticio de una clínica para probar el verificador.
+- **[Fichas en inglés y español](kit/en/index.html)**: repite las 10 fichas en inglés y en español, listas para imprimir.
+
 ## Contenido
 
 - `guia/`: la página de la guía en PT, EN y ES.

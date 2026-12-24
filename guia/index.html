@@ -95,7 +95,7 @@
   .kitlist .l{flex:1;font-weight:600} .kitlist .md{font-size:.8rem;color:var(--mut)}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.8rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -128,7 +128,7 @@
       <p class="lead">Ataque ou queda de sistema não avisam. O estrago depende do que foi combinado antes: quem decide, onde está o backup e como atender no papel.</p>
       <div class="cta">
         <a class="btn" href="#caso">Entender o caso</a>
-        <a class="btn ghost" href="#kit">Baixar o kit</a>
+        <a class="btn ghost" href="#pecas-kit">Baixar o kit</a>
       </div>
     </div>
     <aside><h2>As 3 perguntas que o kit responde</h2><ul><li><strong>Planejar:</strong> o que não pode parar e quem decide?</li><li><strong>Proteger:</strong> o backup restaura de verdade? Quem entra onde?</li><li><strong>Continuar:</strong> como atendemos no papel e o que dizemos às pessoas?</li></ul></aside>
@@ -136,7 +136,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Quando o sistema cai ou um ataque chega, o estrago depende do que estava pronto antes. O Kit Continuidade é um conjunto gratuito de folhas para imprimir e de um verificador simples, feito para pequenas empresas, prefeituras e profissionais autônomos. Ele ajuda a definir o que não pode parar, quem decide, como proteger os dados e o que fazer nas primeiras 24 horas. Para começar basta papel, caneta e meia hora com a equipe. É material educativo e não substitui consultoria técnica ou jurídica.</p>
 </div></section>
 
@@ -163,7 +163,7 @@
     <div class="card"><span class="when">2</span><h3>2. Proteger</h3><p>Reduzir a chance e o tamanho do estrago.</p><ul><li>Backup 3-2-1 com teste de restauração</li><li>Senha forte e segundo fator</li><li>Atualizações em dia</li><li>Acesso mínimo: quem entra onde</li><li>Fornecedores críticos</li></ul></div>
     <div class="card"><span class="when">3</span><h3>3. Continuar</h3><p>Seguir atendendo e falando com as pessoas durante a crise.</p><ul><li>Modo manual: fichas no papel</li><li>Aviso a clientes e cidadãos</li><li>Registro do incidente</li><li>Simulado de 30 minutos por trimestre</li></ul></div>
   </div>
-  <p style="margin-top:26px"><a class="btn" href="#kit">Abrir as folhas</a></p>
+  <p style="margin-top:26px"><a class="btn" href="#pecas-kit">Abrir as folhas</a></p>
 </div></section>
 
 <section id="horas"><div class="wrap">
@@ -195,7 +195,7 @@
 
 <div class="techzone">
 
-<section id="kit"><div class="wrap">
+<section id="pecas-kit"><div class="wrap">
   <span class="chip">O kit</span>
   <h2>10 folhas para imprimir</h2>
   <p class="sub">Cada folha existe em página web (para imprimir) e em Markdown (para editar). Imprima e guarde em lugar que não depende do computador.</p>
@@ -219,6 +219,47 @@
   <h2>Do papel à nota, e da nota ao simulado</h2>
   <p class="sub">O verificador é opcional: serve para medir o que você preencheu e mostrar o que falta.</p>
   <div class="flow"><span>Imprimir as folhas</span><span class="arr">→</span><span>Preencher em 30 minutos com a equipe</span><span class="arr">→</span><span>Copiar os dados para o plano.json</span><span class="arr">→</span><span>Rodar o verificador (nota 0 a 10)</span><span class="arr">→</span><span>Corrigir o que falta</span><span class="arr">→</span><span>Simulado a cada trimestre</span></div>
+</div></section>
+
+<!-- SEM-IA: São folhas para imprimir e um verificador que roda no seu computador, sem IA, sem API e sem internet. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que você precisa ter</h2>
+<p class="sub">Nada: o guia, as folhas e o verificador são gratuitos, sem assinatura nem cobrança por uso. Você só gasta papel e impressão. Se ainda não tem disco externo ou nuvem para as cópias de segurança que o kit recomenda, isso é à parte: confira o preço no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 O que você usa</h3><p>O verificador é opcional e roda em Python 3, que é grátis. Ele lê o seu plano, dá uma nota de 0 a 10 e mostra o que falta. As folhas pedem só papel e caneta.</p></div>
+</div>
+<p class="cu-n">O kit não traz preços de disco externo nem de nuvem; esse gasto depende do que você já tem.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para deixar combinado, antes da crise, o que não pode parar, quem decide, como proteger os dados e o que fazer nas primeiras 24 horas. Para isso, você recebe tudo o que está na lista abaixo. É grátis: as folhas pedem só papel e caneta; o verificador é opcional e precisa de Python 3 no computador.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>O que não pode parar</strong><span>lista até 5 serviços essenciais, com responsável, tempo que aguentam parados e o que fazer no papel.</span></div></li>
+<li><div><strong>Quem decide</strong><span>define quem decide, quem comunica, quem cuida da parte técnica e quem substitui cada pessoa.</span></div></li>
+<li><div><strong>Contatos e fornecedores</strong><span>reúne, em duas folhas, telefones fora do sistema e fornecedores críticos, com um plano B para cada um.</span></div></li>
+<li><div><strong>Plano das primeiras 24 horas</strong><span>mostra o que fazer em três etapas: parar o estrago, ligar o modo manual e restaurar com calma.</span></div></li>
+<li><div><strong>Lista de proteção</strong><span>confere quatro frentes: cópias de segurança, senhas, atualizações e quem tem acesso a cada sistema.</span></div></li>
+<li><div><strong>Fichas do modo manual</strong><span>mantém o trabalho no papel, com fichas de atendimento, recibo, pedido e acompanhamento do dia.</span></div></li>
+<li><div><strong>Avisos prontos</strong><span>traz quatro modelos de mensagem para clientes e cidadãos, do primeiro aviso à volta ao normal.</span></div></li>
+<li><div><strong>Verificador do plano</strong><span>lê o plano que você preencheu no computador, dá nota de 0 a 10 em 15 pontos e aponta o que falta.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Registro do incidente</strong><span>guarda horários, decisões, dados pessoais envolvidos, quem foi avisado e o que melhorar depois.</span></div></li>
+<li><div><strong>Simulado de 30 minutos</strong><span>treina a equipe com cinco cenários de crise e um roteiro minuto a minuto, sem desligar nada.</span></div></li>
+<li><div><strong>Modelo e exemplo de plano</strong><span>oferece um plano em branco para preencher e um exemplo fictício de clínica para testar o verificador.</span></div></li>
+<li><div><strong>Folhas em inglês e espanhol</strong><span>repete as 10 folhas em inglês e em espanhol, prontas para imprimir.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
